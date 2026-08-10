@@ -60,6 +60,23 @@ Copy (or symlink) this repo's contents into `.claude/` at the root of
 `kardiosense-fork`, or install it as a Claude Code plugin pointing at this
 repo — see `.claude-plugin/plugin.json`.
 
+## Installing across projects (Claude Code CLI)
+
+This repo has both manifests Claude Code expects:
+- `.claude-plugin/plugin.json` — describes the plugin itself
+- `.claude-plugin/marketplace.json` — lists it so `/plugin marketplace add` can find it
+
+Add the marketplace, then install the plugin:
+
+```
+/plugin marketplace add Oswald77-dot/kardiosense-claude-plugin
+/plugin install kardiosense-claude-plugin
+```
+
+This installs it into Claude Code's own plugin directory (not into any
+project repo), so it becomes available across every project you open in
+Claude Code — not just `kardiosense-fork`.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Original work by Affaan Mustafa; KardioSense-

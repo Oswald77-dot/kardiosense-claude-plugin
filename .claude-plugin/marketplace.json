@@ -1,0 +1,46 @@
+{
+  "name": "kardiosense-claude-plugin",
+  "owner": {
+    "name": "Oswald-77"
+  },
+  "metadata": {
+    "description": "Trimmed-down Claude Code configuration for the KardioSense cardiovascular risk screening app, forked from everything-claude-code."
+  },
+  "plugins": [
+    {
+      "name": "kardiosense-claude-plugin",
+      "source": "./",
+      "description": "Agents, skills, commands, and rules for a React + TypeScript frontend and ML-backed cardiovascular risk screening product, plus KardioSense-specific project guidelines.",
+      "author": {
+        "name": "Oswald-77"
+      },
+      "homepage": "https://github.com/Oswald77-dot/kardiosense-claude-plugin",
+      "repository": "https://github.com/Oswald77-dot/kardiosense-claude-plugin",
+      "license": "MIT",
+      "keywords": [
+        "kardiosense",
+        "agents",
+        "skills",
+        "commands",
+        "tdd",
+        "code-review",
+        "security",
+        "react",
+        "typescript",
+        "healthcare"
+      ],
+      "category": "workflow",
+      "tags": [
+        "agents",
+        "skills",
+        "commands",
+        "tdd",
+        "code-review",
+        "security",
+        "react",
+        "typescript",
+        "healthcare"
+      ]
+    }
+  ]
+}
